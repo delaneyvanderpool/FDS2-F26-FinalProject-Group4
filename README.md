@@ -2,28 +2,37 @@
 Group Members: Natalie Liu, Delaney Vanderpool, Aya Suleiman 
 
 ## Summary of Findings
-When it comes to gender preferences, we found that there were little to no differences in how males and females choose to 
+Regarding gender preferences, we found little to no difference in how males and females use personality traits to decide whether to see their date again, except that males tend to place slightly more emphasis on attractiveness when evaluating. However, we found slight differences in selectivity: men tend to say yes more often, while women tend to be more cautious. **Delaney and Aya insert your findings here**
 
+## Data Source
 Dataset: Speed Dating Experiment
 Link to Dataset: https://www.kaggle.com/datasets/annavictoria/speed-dating-experiment 
 
+## How to download dataset
+1. Click on the link and download from kaggle
+2. Unzip the downloaded folder
+3. Place in project directory ('data/' folder)
+4. Verify: Run '00_load_data.ipynb' to confirm dataset loads properly before running individual notebooks.
 
-## Research Questions
-1. Natalie - Are there systemic differences in how men and women evaluate their partners?
-2. Delaney - Does a participant’s likelihood of saying "yes" or rating a date highly decline as the round number increases?
-3. Aya - Are people who know what they want in a partner more successful at finding mutual matches?
+## How to Run the Notebooks
+1. Ensure you have Python 3 installed along with JupyterLab (or Jupyter Notebook) and the required libraries (pandas, numpy, matplotlib, seaborn, scikit-learn, statsmodels, jupyterlab).
+2. Run '00_load_data.ipynb' and verify dataset is successfully downloaded.
+3. Once data loading is verified, run the individual notebooks independently in any order!
 
+## Limitations
+- There were patches of missing data, which led to more rows being excluded
+- Not every event had 22 rounds.
+- The same people appear many times.
 
+## References
+Morelia, A. L. (n.d.). Speed dating experiment [Data set]. Kaggle. Retrieved December 6, 2026, from https://www.kaggle.com/datasets/annavictoria/speed-dating-experiment 
 
+## Contribution Statement
+- Natalie: completed Q1, assembled proposal, and outlined majority of README
+- Delaney:
+- Aya:
 
-
-
-
-
-
-
-
-## Team
-- Aya Suleiman (GitHub: @ayasuleiman11-dot) - member
-- Natalie (GitHub: @natliu4322) - assembles proposal.ipynb
-- Delaney (GitHub: @delaneyvanderpool) - owns 00_load_data.ipynb
+## AI Use
+- Natalie: AI was used to clean up wording of the results interpretation and conclusion/limitations. It was also used to confirm accuracy of test/train split.
+- Delaney:
+- Aya: 
