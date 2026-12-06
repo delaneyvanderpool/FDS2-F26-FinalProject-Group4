@@ -1,10 +1,9 @@
-## FDS2-F26-FinalProject-Group4
-Natalie Liu
-Delaney Vanderpool
-Aya Suleiman 
+## Patterns in Mate Selection: Gender, Preferences, and Decision Fatigue
+Group Members: Natalie Liu, Delaney Vanderpool, Aya Suleiman 
 
+## Summary of Findings
+When it comes to gender preferences, we found that there were little to no differences in how males and females choose to 
 
-## Dataset
 Dataset: Speed Dating Experiment
 Link to Dataset: https://www.kaggle.com/datasets/annavictoria/speed-dating-experiment 
 
