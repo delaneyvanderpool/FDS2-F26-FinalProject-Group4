@@ -2,7 +2,9 @@
 Group Members: Natalie Liu, Delaney Vanderpool, Aya Suleiman 
 
 ## Summary of Findings
-Regarding gender preferences, we found little to no difference in how males and females use personality traits to decide whether to see their date again, except that males tend to place slightly more emphasis on attractiveness when evaluating. However, we found slight differences in selectivity: men tend to say yes more often, while women tend to be more cautious. **Delaney and Aya insert your findings here**
+Regarding gender preferences, we found little to no difference in how males and females use personality traits to decide whether to see their date again, except that males tend to place slightly more emphasis on attractiveness when evaluating. However, we found slight differences in selectivity: men tend to say yes more often, while women tend to be more cautious. 
+Regarding partner preferences, Aya's analysis found a very weak positive relationship between preference concentration and mutual-match rates, with a correlation of 0.084. However, the regression model showed almost no predictive value when tested on unseen data, suggesting that having more concentrated preferences does not meaningfully predict mutual-match success.
+**Delaney insert your findings here**
 
 ## Data Source
 Dataset: Speed Dating Experiment
@@ -30,9 +32,9 @@ Morelia, A. L. (n.d.). Speed dating experiment [Data set]. Kaggle. Retrieved Dec
 ## Contribution Statement
 - Natalie: completed Q1, assembled proposal, and outlined majority of README
 - Delaney:
-- Aya:
+- Aya: Completed Q2 analysis. Contributed to the final presentation and interpretation of findings
 
 ## AI Use
 - Natalie: AI was used to clean up wording of the results interpretation and conclusion/limitations. It was also used to confirm accuracy of test/train split.
 - Delaney:
-- Aya: 
+- Aya: AI was used to help improve the appearance of graphs by suggesting adjustments to visualization settings. It was also used to help with wording, clarity, and organization throughout the notebook.
